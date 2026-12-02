@@ -1,0 +1,1064 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<script>
+/* ------------------------------------------------------------------
+   여기부터 "내용 끝" 표시까지만 고칩니다.
+   - 따옴표(" ") 안의 글자만 바꿉니다. 따옴표, 쉼표, 괄호는 그대로 둡니다.
+   - 항목을 늘리려면 { ... }, 한 덩어리를 복사해서 바로 아래에 붙입니다.
+   - 항목을 줄이려면 { ... }, 한 덩어리를 통째로 지웁니다.
+   - 프로젝트의 세부 항목 중 ["결과", "..."]는 자동으로 상단 '핵심 결과 하이라이트' 박스로 강조됩니다.
+   - PDF 제출용 파일이 필요하면 우측 상단 [PDF 저장] 버튼을 누르거나 Ctrl+P 후 '배경 그래픽'을 체크해 저장하세요.
+   - 화면이 하얗게 비면 따옴표나 쉼표가 빠진 곳이 있는지 확인합니다.
+------------------------------------------------------------------ */
+const 내용 = {
+  // 강조색. 비워 두면 기본 코발트 블루("#1d4ed8")를 씁니다.
+  강조색: "",
+
+  이름: "조경훈",
+  영문이름: "Gyeong-hun Jo",
+  직함: "안양대학교 통계데이터사이언스학과",
+  한줄소개: "보이지 않는 가치를 데이터로 정량화합니다.",
+  분야: "데이터 분석가 지망 · 회귀분석, 시계열 분석 · R, Python, SQL, SPSS, SAS, MINITAB",
+  소개글: "데이터 분석을 통해 보이지 않는 가치를 정량화하고, 이를 기반으로 의사결정을 지원하는 데이터 분석가를 지망합니다. 통계적 지식과 프로그래밍 능력을 활용하여 다양한 데이터 문제를 해결하며, 분석 결과를 명확하게 전달하는 능력을 갖추고 있습니다.",
+  // 사진 파일을 이 HTML 파일과 같은 폴더에 두고 파일 이름을 적습니다. 비워 두면 이름 첫 글자가 나옵니다.
+  사진: "",
+
+  // 상단 KPI 지표 카드 (2~4개 권장)
+  숫자: [
+    { 값: "3건", 설명: "데이터 분석 프로젝트", 보조: "캡스톤 · 자동화 · 과제" },
+    { 값: "DIAT", 설명: "보유 자격증", 보조: "스프레드시트 고급 · 워드 중급" },
+    { 값: "4.0 / 4.5", 설명: "전공 평점", 보조: "통계데이터사이언스" }
+  ],
+
+  프로젝트제목: "프로젝트",
+  프로젝트: [
+    {
+      제목: "안양대 재학생 통학 기회비용 및 자취 손익분기점 분석",
+      구분: "캡스톤디자인",
+      기간: "2026.09 – 2026.12",
+      요약: "통학 시간의 기회비용을 정량화해 재학생의 통학·자취 의사결정 손익분기점을 도출했습니다.",
+      태그: ["Python", "선형회귀", "랜덤 포레스트", "K-Means", "결정나무", "몬테카를로"],
+      // 핵심 지표 뱃지 (비워 두면 표시하지 않습니다)
+      핵심지표: ["3개 군집 세분화", "손익분기점 모델링", "[R² 등 검증 수치 입력]"],
+      세부: [
+        ["문제", "통학 시간과 주거 비용 사이에서 재학생이 합리적인 주거 형태를 판단할 수 있는 정량 기준 마련"],
+        ["자료", "공공교통 API, KTDB 통행시간가치 지침, 부동산 실거래가, CVM 설문 데이터 ([행×열 규모 입력])"],
+        ["방법", "Python 전처리 후 선형회귀·랜덤 포레스트로 비용 모형 추정, K-Means·결정나무 군집 분류 및 몬테카를로 시뮬레이션 수행"],
+        ["결과", "자취 권장군 등 3개 군집 분류 및 통학 시간별 자취 손익분기점 산출 ([R² 및 오차 지표 입력])"],
+        ["내 역할", "[데이터 수집 · 모델링 · 시뮬레이션 중 직접 맡은 역할 입력]"]
+      ],
+      // 프로젝트 대표 그래프나 결과 이미지 파일명(선택). 예: "capstone_chart.png"
+      이미지: "",
+      이미지설명: "",
+      링크: "",
+      링크이름: "보고서 보기"
+    },
+    {
+      제목: "Excel VBA 기반 통계 분석 및 가설검정 자동화",
+      구분: "개인 프로젝트",
+      기간: "2026.09 – 2026.12",
+      요약: "반복적인 회귀분석과 유의수준별 가설검정 절차를 매크로로 자동화해 분석 효율을 높였습니다.",
+      태그: ["Excel VBA", "회귀분석", "가설검정", "업무 자동화"],
+      핵심지표: ["유의수준 3단계 자동 판별", "[작업 시간 단축률 입력]"],
+      세부: [
+        ["문제", "다수 데이터셋에 대한 통계 검정을 수작업으로 반복할 때 발생하는 시간 소요와 휴먼 에러 최소화"],
+        ["자료", "[적용한 데이터셋 설명 및 규모 입력]"],
+        ["방법", "Excel VBA 매크로로 회귀 모형 적합 및 유의수준(0.1, 0.05, 0.01)별 가설검정 자동 판별 파이프라인 구현"],
+        ["결과", "반복 검정 작업 시간 단축 및 일관된 통계 리포트 자동 출력 ([구체적 단축 시간 입력])"],
+        ["내 역할", "매크로 로직 설계, 코드 구현 및 검증 전체 담당"]
+      ],
+      이미지: "",
+      이미지설명: "",
+      링크: "",
+      링크이름: "코드 보기"
+    },
+    {
+      제목: "경진대회 또는 수업 과제 프로젝트 제목",
+      구분: "경진대회",
+      기간: "2025.09 – 2025.11",
+      요약: "무엇을 예측하거나 밝히려 했는지 한 줄로 적습니다.",
+      태그: ["R", "시계열 분석", "SQL"],
+      핵심지표: ["[순위 또는 정확도 입력]", "[기준 모형 대비 개선폭]"],
+      세부: [
+        ["문제", "해결하고자 한 과제나 의사결정 문제를 적습니다."],
+        ["자료", "출처, 기간, 행과 열의 수를 적습니다."],
+        ["방법", "전처리, 사용한 모형, 평가 지표를 적습니다."],
+        ["결과", "검증 정확도, RMSE 개선폭, 수상 순위 등 숫자로 적습니다."],
+        ["내 역할", "팀에서 직접 맡은 일을 적습니다."]
+      ],
+      이미지: "",
+      이미지설명: "",
+      링크: "",
+      링크이름: "코드 보기"
+    }
+  ],
+
+  역량제목: "분석 역량 및 도구",
+  역량: [
+    { 이름: "프로그래밍 언어", 항목: ["Python", "R", "SQL", "Excel VBA"] },
+    { 이름: "통계 · 모델링", 항목: ["회귀분석", "시계열 분석", "분류·군집화 (K-Means, 결정나무, 랜덤 포레스트)", "가설검정", "몬테카를로 시뮬레이션"] },
+    { 이름: "통계 · 분석 도구", 항목: ["SPSS", "SAS", "MINITAB", "Jupyter", "RStudio", "Excel", "Git"] }
+  ],
+
+  이력제목: "학력 · 수상 · 활동",
+  이력: [
+    { 기간: "2023.03 – 2027.02", 분류: "학력", 제목: "통계데이터사이언스학과 학사", 기관: "안양대학교", 설명: "전공 평점 4.0 / 4.5 · 주요 수강 과목: 회귀분석, 시계열분석, 다변량통계, 데이터마이닝, 캡스톤디자인" },
+    { 기간: "2026.11", 분류: "수상", 제목: "[수상 이름 입력]", 기관: "[주최 기관]", 설명: "[어떤 작품으로 받았는지 적습니다]" },
+    { 기간: "2025.03 – 2025.12", 분류: "활동", 제목: "[동아리·대외활동 이름]", 기관: "[소속]", 설명: "[맡은 역할을 적습니다]" },
+    { 기간: "2022.08.12", 분류: "자격증", 제목: "디지털정보활용능력(DIAT)", 기관: "한국정보통신진흥협회(KAIT)", 설명: "스프레드시트 고급 · 워드프로세서 중급" }
+  ],
+
+  // 주소가 없는 항목은 { ... }, 한 덩어리를 통째로 지웁니다.
+  연락처: [
+    { 이름: "이메일", 표시: "jkh7854@naver.com", 주소: "mailto:jkh7854@naver.com" },
+    { 이름: "GitHub", 표시: "github.com/아이디", 주소: "https://github.com/" }
+  ]
+};
+/* ------------------------------ 내용 끝 ------------------------------ */
+</script>
+<style>
+:root {
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --accent-dark: #1e3a8a;
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --ink: #0f172a;
+  --ink-body: #334155;
+  --sub: #64748b;
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 3px rgba(15, 23, 42, .05), 0 4px 14px rgba(15, 23, 42, .04);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.68;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+.num { font-variant-numeric: tabular-nums; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+/* Navigation */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+nav .wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 58px;
+  flex-wrap: wrap;
+}
+nav .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 15px;
+  margin-right: auto;
+}
+nav .brand .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 14px;
+  font-weight: 500;
+}
+nav .links a { color: var(--sub); transition: color .15s; }
+nav .links a:hover { color: var(--accent); text-decoration: none; }
+.btn-print {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 13px/1 inherit;
+  cursor: pointer;
+  transition: all .15s;
+}
+.btn-print:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Main Container */
+main { padding: 32px 0 64px; }
+
+/* Hero Dashboard Card */
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--accent);
+}
+.hero-top {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+.photo {
+  width: 112px;
+  height: 136px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex: none;
+  border: 1px solid var(--line);
+}
+.photo-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  color: #fff;
+  font-size: 42px;
+  font-weight: 700;
+  border: none;
+}
+.hero-identity { flex: 1; min-width: 0; }
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+h1 small {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--sub);
+  letter-spacing: 0;
+}
+.lead {
+  margin: 12px 0 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -.015em;
+  line-height: 1.45;
+}
+.hero-divider {
+  height: 1px;
+  background: var(--line);
+  margin: 22px 0 18px;
+}
+.field-line {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-dark);
+  margin: 0 0 10px;
+}
+.intro {
+  margin: 0;
+  color: var(--ink-body);
+  font-size: 15px;
+  max-width: 820px;
+}
+.hero-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.contact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  font-size: 13.5px;
+  color: var(--ink-body);
+  transition: border-color .15s, color .15s;
+}
+.contact-chip b { color: var(--sub); font-weight: 600; font-size: 12.5px; }
+.contact-chip:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+/* KPI Strip */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.kpi-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sub);
+}
+.kpi-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.25;
+  letter-spacing: -.02em;
+}
+.kpi-sub {
+  font-size: 12.5px;
+  color: var(--sub);
+}
+
+/* Section Headers */
+section { margin-top: 44px; }
+.sec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -.015em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+h2 .num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Filter Tabs */
+.filter-bar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--sub);
+  font: 600 13px/1 inherit;
+  cursor: pointer;
+  transition: all .15s;
+}
+.filter-btn:hover { border-color: var(--accent-border); color: var(--accent); }
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* Project Cards */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px 28px;
+  transition: border-color .15s;
+}
+.project-card:hover { border-color: var(--line-strong); }
+.project-card.hidden { display: none; }
+
+.proj-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.proj-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.cat-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 12.5px;
+}
+.proj-period { color: var(--sub); font-weight: 500; }
+.proj-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+}
+.proj-link:hover { background: var(--accent-border); text-decoration: none; }
+
+.project-card h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: -.015em;
+}
+.proj-summary {
+  margin: 0 0 14px;
+  color: var(--ink-body);
+  font-size: 15px;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.tech-tag {
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  color: var(--ink-body);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+/* Result Highlight Box */
+.result-box {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  margin: 0 0 18px;
+}
+.result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.result-label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.metric-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.metric-chip {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.result-text {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+/* Project Details Grid */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 8px 16px;
+  margin: 0;
+  font-size: 14.5px;
+}
+.detail-grid dt {
+  color: var(--sub);
+  font-weight: 700;
+  font-size: 13.5px;
+  padding-top: 1px;
+}
+.detail-grid dd {
+  margin: 0;
+  color: var(--ink-body);
+}
+
+/* Optional Chart/Image */
+.proj-figure {
+  margin: 18px 0 0;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+}
+.proj-figure img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 4px;
+  cursor: zoom-in;
+}
+.proj-figure figcaption {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--sub);
+  text-align: center;
+}
+
+/* Skills Grid */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+.skill-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 22px;
+}
+.skill-card h3 {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.skill-card h3::before {
+  content: "";
+  width: 4px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.skill-pills li {
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-body);
+}
+
+/* Record / Timeline Card */
+.record-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.record-item {
+  display: grid;
+  grid-template-columns: 155px 72px 1fr;
+  gap: 14px;
+  align-items: baseline;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.record-item:last-child { border-bottom: none; }
+.rec-when { font-size: 13.5px; color: var(--sub); font-weight: 600; }
+.rec-type {
+  display: inline-block;
+  text-align: center;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  color: var(--sub);
+  font-size: 12px;
+  font-weight: 700;
+}
+.rec-body b { font-size: 15.5px; color: var(--ink); }
+.rec-org { font-size: 14px; color: var(--accent); font-weight: 600; margin-left: 8px; }
+.rec-desc { margin: 4px 0 0; font-size: 14px; color: var(--sub); }
+
+/* Contact Card */
+.contact-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 8px 24px;
+}
+.contact-list { list-style: none; margin: 0; padding: 0; }
+.contact-list li {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+.contact-list li:last-child { border-bottom: none; }
+.c-name { font-size: 13.5px; font-weight: 700; color: var(--sub); }
+.c-val { font-size: 15px; font-weight: 600; }
+.print-url { display: none; font-size: 12px; color: var(--sub); font-weight: 400; margin-left: 6px; }
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--sub);
+  font-size: 13px;
+}
+
+/* Image Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, .85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 24px;
+  cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 95%;
+  max-height: 90vh;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .wrap { padding: 0 16px; }
+  .hero-card { padding: 24px 20px; }
+  .hero-top { flex-direction: column; align-items: flex-start; gap: 18px; }
+  h1 { font-size: 28px; }
+  .lead { font-size: 17.5px; }
+  .project-card { padding: 20px 18px; }
+  .detail-grid { grid-template-columns: 1fr; gap: 3px; }
+  .detail-grid dt { margin-top: 8px; }
+  .record-item { grid-template-columns: 1fr; gap: 4px; padding: 14px 18px; }
+  .rec-type { width: fit-content; }
+  .contact-list li { grid-template-columns: 1fr; gap: 2px; }
+  nav .links { display: none; }
+}
+
+/* ================= PDF / PRINT OPTIMIZATION ================= */
+@page {
+  size: A4 portrait;
+  margin: 12mm 13mm 12mm 13mm;
+}
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    background: #ffffff !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+    color: #0f172a;
+  }
+  nav, .filter-bar, .btn-print, .lightbox { display: none !important; }
+  .wrap { max-width: 100%; padding: 0; }
+  main { padding: 0; }
+
+  .hero-card, .kpi-card, .project-card, .skill-card, .record-card, .contact-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 8px !important;
+  }
+  .hero-card { padding: 18px 20px; break-inside: avoid; page-break-inside: avoid; }
+  .hero-top { gap: 18px; }
+  .photo { width: 82px; height: 100px; }
+  .photo-empty { font-size: 32px; }
+  h1 { font-size: 22pt; }
+  h1 small { font-size: 11pt; }
+  .lead { font-size: 13pt; margin-top: 6px; }
+  .hero-divider { margin: 12px 0 10px; }
+  .intro { font-size: 9.8pt; }
+  .hero-contacts { margin-top: 10px; gap: 6px; }
+  .contact-chip { padding: 3px 8px; font-size: 9pt; }
+
+  .kpi-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10px;
+    margin-top: 12px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .kpi-card { padding: 10px 14px; }
+  .kpi-value { font-size: 17pt; }
+  .kpi-label, .kpi-sub { font-size: 8.5pt; }
+
+  section { margin-top: 18px; }
+  .sec-head { margin-bottom: 10px; break-after: avoid; page-break-after: avoid; }
+  h2 { font-size: 13pt; break-after: avoid; page-break-after: avoid; }
+  h2 .num-badge { width: 22px; height: 22px; font-size: 9.5pt; }
+
+  .project-list { gap: 12px; }
+  .project-card {
+    display: block !important; /* 인쇄 시 필터와 무관하게 전체 출력 */
+    padding: 15px 18px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .project-card h3 { font-size: 13pt; }
+  .proj-summary { font-size: 9.8pt; margin-bottom: 8px; }
+  .tag-row { margin-bottom: 10px; gap: 4px; }
+  .tech-tag { font-size: 8.5pt; padding: 2px 7px; }
+
+  .result-box { padding: 10px 14px; margin-bottom: 10px; }
+  .result-label { font-size: 8pt; }
+  .metric-chip { font-size: 8.5pt; padding: 1px 7px; }
+  .result-text { font-size: 10pt; }
+
+  .detail-grid { grid-template-columns: 70px 1fr; gap: 4px 12px; font-size: 9.5pt; }
+  .detail-grid dt { font-size: 9pt; }
+  .proj-figure img { max-height: 200px; }
+
+  .skill-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .skill-card { padding: 12px 14px; break-inside: avoid; page-break-inside: avoid; }
+  .skill-card h3 { font-size: 10pt; margin-bottom: 8px; }
+  .skill-pills { gap: 4px; }
+  .skill-pills li { font-size: 8.5pt; padding: 3px 7px; }
+
+  .record-item {
+    grid-template-columns: 120px 58px 1fr;
+    gap: 10px;
+    padding: 9px 14px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .rec-when { font-size: 9pt; }
+  .rec-type { font-size: 8pt; padding: 1px 5px; }
+  .rec-body b { font-size: 10pt; }
+  .rec-org, .rec-desc { font-size: 9pt; }
+
+  .contact-card { padding: 4px 16px; break-inside: avoid; page-break-inside: avoid; }
+  .contact-list li { padding: 8px 0; grid-template-columns: 100px 1fr; }
+  .c-name { font-size: 9pt; }
+  .c-val { font-size: 9.8pt; }
+  .print-url { display: inline; }
+
+  footer { margin-top: 16px; font-size: 8.5pt; }
+}
+</style>
+</head>
+<body>
+<div id="page"></div>
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+  <img id="lightbox-img" src="" alt="확대 이미지">
+</div>
+
+<script>
+// 아래는 화면을 그리는 부분입니다. 고치지 않아도 됩니다.
+const 글 = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+}[c]));
+const 목록 = (a, f) => (a || []).map(f).join("");
+
+// 사용자 지정 강조색 적용
+if (내용.강조색) {
+  document.documentElement.style.setProperty("--accent", 내용.강조색);
+}
+document.title = `${내용.이름} | 데이터 분석 포트폴리오`;
+
+const 사진 = () => 내용.사진
+  ? `<img class="photo" src="${글(내용.사진)}" alt="${글(내용.이름)} 사진">`
+  : `<div class="photo photo-empty" aria-hidden="true">${글((내용.이름 || "").slice(0, 1))}</div>`;
+
+const 상단연락처 = () => (내용.연락처 && 내용.연락처.length)
+  ? `<div class="hero-contacts">${목록(내용.연락처, c =>
+      `<a class="contact-chip" href="${글(c.주소)}" target="_blank" rel="noopener"><b>${글(c.이름)}</b><span>${글(c.표시)}</span></a>`
+    )}</div>`
+  : "";
+
+const 핵심지표바 = () => (내용.숫자 && 내용.숫자.length)
+  ? `<div class="kpi-grid">${목록(내용.숫자, n => `
+      <div class="kpi-card">
+        <span class="kpi-label">${글(n.설명)}</span>
+        <span class="kpi-value num">${글(n.값)}</span>
+        ${n.보조 ? `<span class="kpi-sub">${글(n.보조)}</span>` : ""}
+      </div>`)}</div>`
+  : "";
+
+// 프로젝트의 세부 항목에서 '결과'를 자동 분리해 하이라이트 박스로 렌더링
+const 프로젝트카드 = p => {
+  const 세부목록 = p.세부 || [];
+  const 결과항목 = 세부목록.find(d => String(d[0]).trim() === "결과");
+  const 나머지세부 = 세부목록.filter(d => String(d[0]).trim() !== "결과");
+  const 핵심지표 = (p.핵심지표 || []).filter(Boolean);
+
+  const 결과박스 = (결과항목 || 핵심지표.length) ? `
+    <div class="result-box">
+      <div class="result-head">
+        <span class="result-label">Key Result · 핵심 성과</span>
+        ${핵심지표.length ? `<div class="metric-chips">${목록(핵심지표, m => `<span class="metric-chip num">${글(m)}</span>`)}</div>` : ""}
+      </div>
+      ${결과항목 ? `<p class="result-text">${글(결과항목[1])}</p>` : ""}
+    </div>` : "";
+
+  const 태그줄 = (p.태그 && p.태그.length)
+    ? `<div class="tag-row">${목록(p.태그, t => `<span class="tech-tag">${글(t)}</span>`)}</div>`
+    : "";
+
+  const 세부표 = 나머지세부.length
+    ? `<dl class="detail-grid">${목록(나머지세부, d => `<dt>${글(d[0])}</dt><dd>${글(d[1])}</dd>`)}</dl>`
+    : "";
+
+  const 이미지영역 = p.이미지 ? `
+    <figure class="proj-figure">
+      <img src="${글(p.이미지)}" alt="${글(p.이미지설명 || p.제목)}" onclick="openLightbox(this.src)">
+      ${p.이미지설명 ? `<figcaption>${글(p.이미지설명)}</figcaption>` : ""}
+    </figure>` : "";
+
+  const 링크버튼 = p.링크
+    ? `<a class="proj-link" href="${글(p.링크)}" target="_blank" rel="noopener">${글(p.링크이름 || "자세히 보기")} ↗</a>`
+    : "";
+
+  return `
+    <article class="project-card" data-cat="${글(p.구분 || "기타")}">
+      <div class="proj-top">
+        <div class="proj-meta">
+          <span class="cat-pill">${글(p.구분)}</span>
+          <span class="proj-period num">${글(p.기간)}</span>
+        </div>
+        ${링크버튼}
+      </div>
+      <h3>${글(p.제목)}</h3>
+      <p class="proj-summary">${글(p.요약)}</p>
+      ${태그줄}
+      ${결과박스}
+      ${세부표}
+      ${이미지영역}
+    </article>`;
+};
+
+// 구분 필터 버튼 생성
+const 구분목록 = [...new Set((내용.프로젝트 || []).map(p => p.구분).filter(Boolean))];
+const 필터바 = 구분목록.length > 1
+  ? `<div class="filter-bar" role="tablist" aria-label="프로젝트 구분 필터">
+      <button type="button" class="filter-btn active" data-filter="ALL">전체 (${내용.프로젝트.length})</button>
+      ${목록(구분목록, c => `<button type="button" class="filter-btn" data-filter="${글(c)}">${글(c)}</button>`)}
+    </div>`
+  : "";
+
+document.getElementById("page").innerHTML = `
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dot"></span>${글(내용.이름)}</a>
+    <div class="links">
+      <a href="#work">${글(내용.프로젝트제목)}</a>
+      <a href="#skill">${글(내용.역량제목)}</a>
+      <a href="#record">${글(내용.이력제목)}</a>
+      <a href="#contact">연락처</a>
+    </div>
+    <button type="button" class="btn-print" onclick="window.print()">PDF 저장 / 인쇄</button>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+  <header class="hero-card">
+    <div class="hero-top">
+      ${사진()}
+      <div class="hero-identity">
+        <div class="role-badge">${글(내용.직함)}</div>
+        <h1>${글(내용.이름)}<small>${글(내용.영문이름)}</small></h1>
+        <p class="lead">${글(내용.한줄소개)}</p>
+      </div>
+    </div>
+    <div class="hero-divider"></div>
+    ${내용.분야 ? `<p class="field-line">${글(내용.분야)}</p>` : ""}
+    <p class="intro">${글(내용.소개글)}</p>
+    ${상단연락처()}
+  </header>
+
+  ${핵심지표바()}
+
+  <section id="work">
+    <div class="sec-head">
+      <h2><span class="num-badge num">01</span>${글(내용.프로젝트제목)}</h2>
+      ${필터바}
+    </div>
+    <div class="project-list" id="project-list">
+      ${목록(내용.프로젝트, 프로젝트카드)}
+    </div>
+  </section>
+
+  <section id="skill">
+    <div class="sec-head">
+      <h2><span class="num-badge num">02</span>${글(내용.역량제목)}</h2>
+    </div>
+    <div class="skill-grid">
+      ${목록(내용.역량, g => `
+        <div class="skill-card">
+          <h3>${글(g.이름)}</h3>
+          <ul class="skill-pills">${목록(g.항목, x => `<li>${글(x)}</li>`)}</ul>
+        </div>`)}
+    </div>
+  </section>
+
+  <section id="record">
+    <div class="sec-head">
+      <h2><span class="num-badge num">03</span>${글(내용.이력제목)}</h2>
+    </div>
+    <div class="record-card">
+      ${목록(내용.이력, r => `
+        <div class="record-item">
+          <div class="rec-when num">${글(r.기간)}</div>
+          <div>${r.분류 ? `<span class="rec-type">${글(r.분류)}</span>` : ""}</div>
+          <div class="rec-body">
+            <b>${글(r.제목)}</b>${r.기관 ? `<span class="rec-org">${글(r.기관)}</span>` : ""}
+            ${r.설명 ? `<p class="rec-desc">${글(r.설명)}</p>` : ""}
+          </div>
+        </div>`)}
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head">
+      <h2><span class="num-badge num">04</span>연락처</h2>
+    </div>
+    <div class="contact-card">
+      <ul class="contact-list">
+        ${목록(내용.연락처, c => `
+          <li>
+            <span class="c-name">${글(c.이름)}</span>
+            <span class="c-val">
+              <a href="${글(c.주소)}" target="_blank" rel="noopener">${글(c.표시)}</a>
+              ${c.주소 && !c.주소.startsWith("mailto:") ? `<span class="print-url">(${글(c.주소)})</span>` : ""}
+            </span>
+          </li>`)}
+      </ul>
+    </div>
+  </section>
+
+  <footer>${글(내용.이름)} (${글(내용.영문이름)}) · Data Analytics Portfolio</footer>
+</main>`;
+
+// 프로젝트 필터 동작
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const target = btn.dataset.filter;
+    document.querySelectorAll(".project-card").forEach(card => {
+      card.classList.toggle("hidden", target !== "ALL" && card.dataset.cat !== target);
+    });
+  });
+});
+
+// 이미지 확대 보기
+function openLightbox(src) {
+  document.getElementById("lightbox-img").src = src;
+  document.getElementById("lightbox").classList.add("open");
+}
+</script>
+</body>
+</html>
